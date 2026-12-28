@@ -18,3 +18,26 @@
 | Masukan            | Pemberi masukan | Keputusan                                              | PBI tindak lanjut | Penanggung jawab |
 | ------------------ | --------------- | ------------------------------------------------------ | ----------------- | ---------------- |
 | [Masukan spesifik] | [Nama/peran]    | [Tambah, ubah, prioritaskan ulang, atau bahas kembali] | [ID PBI]          | [Nama]           |
+
+_Daily Scrum Sprint 2_
+
+Daily Scrum 1
+
+Daily Scrum 2
+https://youtu.be/qnnnj9cgQhI
+Daily Scrum 3
+https://youtu.be/FFaP_CjNNTk
+Daily Scrum 4
+https://youtu.be/HPp9J7ABVp0
+Daily Scrum 5
+https://youtu.be/BO_IVBEEOoU
+Daily Scrum 6
+https://youtu.be/VKtlZ_2H528
+Daily Scrum 7
+https://youtu.be/KoQ1wct4_ZY
+Daily Scrum 8
+https://youtu.be/gH7iVdup-NU
+Daily Scrum 9
+https://youtu.be/aJLqnGuqAlA
+Daily Scrum 10
+https://youtu.be/bROstfbrlQs
