@@ -2,7 +2,7 @@
 
 - **Kelompok** · [SKS Berkelanjutan]
 - **Periode sprint** · [01/12/2026 – 14/12/2026]
-- **Sprint Goal** · [Tujuan sprint]
+- **Sprint Goal** · ["Membangun fondasi keamanan akses sistem sesuai peran (Pemilik dan Karyawan/Kasir), pengelolaan akun kasir, serta pencatatan dasar data barang (lihat, cari, tambah, dan hapus) agar sistem dan katalog awal toko siap digunakan."]
 
 Tambahkan satu baris setelah setiap sesi. Cantumkan nomor Issue atau ID PBI
 jika relevan. Isi “Tidak ada” jika tidak ada hambatan.
